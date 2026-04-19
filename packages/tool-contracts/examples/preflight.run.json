@@ -1,0 +1,22 @@
+{
+  "name": "preflight.run",
+  "risk": "L1",
+  "description": "Ejecutar preflight sobre un job existente.",
+  "requires_confirmation": false,
+  "input_schema": {
+    "type": "object",
+    "required": ["job_id"],
+    "properties": {
+      "job_id": {"type": "string"},
+      "profile_id": {"type": "string"}
+    }
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "status": {"type": "string"},
+      "duration_ms": {"type": "integer"},
+      "issues": {"type": "array"}
+    }
+  }
+}

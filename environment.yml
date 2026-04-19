@@ -1,0 +1,7 @@
+name: pitstop-ai-copilot
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - nodejs=20
+  - pip

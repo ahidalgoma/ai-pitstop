@@ -1,0 +1,13 @@
+{
+  "job_id": "job-placeholder",
+  "operation": "split",
+  "status": "completed",
+  "output_paths": [
+    "C:/pitstop/mock/split/job-part-001.pdf",
+    "C:/pitstop/mock/split/job-part-002.pdf"
+  ],
+  "parameters": {
+    "pages_per_split": 2
+  },
+  "duration_ms": 1204
+}

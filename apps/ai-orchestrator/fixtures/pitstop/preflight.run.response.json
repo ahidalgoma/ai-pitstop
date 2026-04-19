@@ -1,0 +1,17 @@
+{
+  "job_id": "job-placeholder",
+  "status": "completed",
+  "duration_ms": 842,
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "FONT_EMBED",
+      "message": "Fuente no incrustada"
+    },
+    {
+      "severity": "error",
+      "code": "RGB_CONTENT",
+      "message": "Contenido RGB detectado"
+    }
+  ]
+}

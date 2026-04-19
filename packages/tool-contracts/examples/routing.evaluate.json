@@ -1,0 +1,21 @@
+{
+  "name": "routing.evaluate",
+  "risk": "L1",
+  "description": "Evaluar la ruta de un job y devolver la regla aplicable.",
+  "requires_confirmation": true,
+  "input_schema": {
+    "type": "object",
+    "required": ["job_id"],
+    "properties": {
+      "job_id": {"type": "string"},
+      "rule_id": {"type": "string"}
+    }
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "matched_rule": {"type": "string"},
+      "message": {"type": "string"}
+    }
+  }
+}

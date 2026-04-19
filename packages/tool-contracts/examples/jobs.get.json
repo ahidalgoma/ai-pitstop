@@ -1,0 +1,21 @@
+{
+  "name": "jobs.get",
+  "risk": "L0",
+  "description": "Recuperar el detalle de un job de Pitstop por id.",
+  "requires_confirmation": false,
+  "input_schema": {
+    "type": "object",
+    "required": ["job_id"],
+    "properties": {
+      "job_id": {"type": "string"}
+    }
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "job_id": {"type": "string"},
+      "status": {"type": "string"},
+      "errors": {"type": "array"}
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "total": 3,
+  "items": [
+    {
+      "job_id": "job-1001",
+      "status": "FAILED",
+      "source_id": "hot-folder-a",
+      "filename": "catalogo-abril.pdf"
+    },
+    {
+      "job_id": "job-1002",
+      "status": "READY",
+      "source_id": "api-upload",
+      "filename": "manual-tecnico.pdf"
+    },
+    {
+      "job_id": "job-1003",
+      "status": "FAILED",
+      "source_id": "hot-folder-b",
+      "filename": "packaging-proof.pdf"
+    }
+  ]
+}

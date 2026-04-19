@@ -1,0 +1,28 @@
+version: 1
+
+roles:
+  viewer:
+    allowed_risks: [L0, L1]
+  operator:
+    allowed_risks: [L0, L1, L2]
+  supervisor:
+    allowed_risks: [L0, L1, L2, L3]
+  admin:
+    allowed_risks: [L0, L1, L2, L3]
+
+tools:
+  health.get:
+    confirmation: false
+  jobs.list:
+    confirmation: false
+  jobs.get:
+    confirmation: false
+  preflight.run:
+    confirmation: false
+  corrections.apply:
+    confirmation: true
+    require_dry_run_first: true
+  routing.evaluate:
+    confirmation: true
+  transformations.split:
+    confirmation: true

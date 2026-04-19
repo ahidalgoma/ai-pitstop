@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ToolSpec",
+  "type": "object",
+  "required": ["name", "risk", "description", "input_schema", "output_schema"],
+  "properties": {
+    "name": {"type": "string"},
+    "risk": {"type": "string", "enum": ["L0", "L1", "L2", "L3"]},
+    "description": {"type": "string"},
+    "requires_confirmation": {"type": "boolean"},
+    "input_schema": {"type": "object"},
+    "output_schema": {"type": "object"}
+  }
+}

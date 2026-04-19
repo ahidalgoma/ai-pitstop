@@ -1,0 +1,13 @@
+{
+  "job_id": "job-placeholder",
+  "status": "accepted",
+  "dry_run": true,
+  "action_list_id": "REQUIRES_SELECTION",
+  "message": "Mock correction accepted",
+  "outputs": [
+    {
+      "type": "report",
+      "path": "C:/pitstop/mock/report.json"
+    }
+  ]
+}

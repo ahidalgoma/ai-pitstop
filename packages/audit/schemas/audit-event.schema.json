@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AuditEvent",
+  "type": "object",
+  "required": ["event_id", "conversation_id", "event_type", "timestamp"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "conversation_id": {"type": "string"},
+    "event_type": {"type": "string", "enum": ["prompt_received", "plan_created", "plan_confirmed", "tool_executed", "response_sent"]},
+    "timestamp": {"type": "string"},
+    "user_role": {"type": "string"},
+    "plan_id": {"type": "string"},
+    "tool_name": {"type": "string"},
+    "payload": {"type": "object"}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "job_id": "job-placeholder",
+  "status": "FAILED",
+  "priority": "normal",
+  "source_id": "hot-folder-a",
+  "filename": "catalogo-abril.pdf",
+  "created_at": "2026-04-19T16:00:00Z",
+  "updated_at": "2026-04-19T16:05:00Z",
+  "errors": [
+    {
+      "code": "PRECHECK_001",
+      "message": "El PDF contiene recursos faltantes"
+    }
+  ]
+}

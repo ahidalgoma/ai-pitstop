@@ -1,0 +1,22 @@
+{
+  "name": "transformations.split",
+  "risk": "L2",
+  "description": "Dividir un PDF de un job en multiples salidas.",
+  "requires_confirmation": true,
+  "input_schema": {
+    "type": "object",
+    "required": ["job_id"],
+    "properties": {
+      "job_id": {"type": "string"},
+      "pages_per_split": {"type": "integer", "minimum": 1}
+    }
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "operation": {"type": "string"},
+      "status": {"type": "string"},
+      "output_paths": {"type": "array"}
+    }
+  }
+}
